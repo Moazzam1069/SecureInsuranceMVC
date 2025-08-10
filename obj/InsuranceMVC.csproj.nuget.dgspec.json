@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Tayeb\\InsuranceMVC\\InsuranceMVC.csproj": {}
+    "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\InsuranceMVC.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Tayeb\\InsuranceMVC\\InsuranceMVC.csproj": {
+    "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\InsuranceMVC.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Tayeb\\InsuranceMVC\\InsuranceMVC.csproj",
+        "projectUniqueName": "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\InsuranceMVC.csproj",
         "projectName": "InsuranceMVC",
-        "projectPath": "C:\\Users\\Tayeb\\InsuranceMVC\\InsuranceMVC.csproj",
+        "projectPath": "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\InsuranceMVC.csproj",
         "packagesPath": "C:\\Users\\Tayeb\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Tayeb\\InsuranceMVC\\obj\\",
+        "outputPath": "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Tayeb\\AppData\\Roaming\\NuGet\\NuGet.Config"

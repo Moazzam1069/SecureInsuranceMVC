@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GidPMArR5LU=",
+  "dgSpecHash": "2/rw1ySvkCY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Tayeb\\InsuranceMVC\\InsuranceMVC.csproj",
+  "projectFilePath": "C:\\Users\\Tayeb\\Desktop\\SecureInsuranceMVC\\InsuranceMVC.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Tayeb\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Tayeb\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
